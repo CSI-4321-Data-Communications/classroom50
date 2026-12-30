@@ -37,6 +37,24 @@
       },
       "mode": "individual",
       "autograder": "default"
+    },
+    {
+      "slug": "udp-demo",
+      "name": "UDP-demo",
+      "description": "This is for a walkthrough in class. This isn't graded.",
+      "template": {
+        "owner": "CSI-4321-Data-Communications",
+        "repo": "UDP-demo",
+        "branch": "main"
+      },
+      "mode": "individual",
+      "autograder": "default",
+      "no_autograder": true,
+      "grading": {
+        "mode": "off"
+      },
+      "copy_about": true,
+      "copy_topics": true
     }
   ]
 }
