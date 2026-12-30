@@ -66,6 +66,26 @@
       },
       "mode": "individual",
       "autograder": "default"
+    },
+    {
+      "slug": "project-3",
+      "name": "Project 3",
+      "template": {
+        "owner": "CSI-4321-Data-Communications",
+        "repo": "Project3",
+        "branch": "main"
+      },
+      "mode": "team",
+      "autograder": "default",
+      "max_group_size": 4,
+      "team_formation": "teacher",
+      "feedback_pr": true,
+      "no_autograder": true,
+      "grading": {
+        "mode": "off"
+      },
+      "copy_about": true,
+      "copy_topics": true
     }
   ]
 }
