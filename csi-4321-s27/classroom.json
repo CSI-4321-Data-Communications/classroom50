@@ -1,0 +1,26 @@
+{
+  "schema": "classroom50/classroom/v1",
+  "name": "CSI-4321-S27",
+  "short_name": "csi-4321-s27",
+  "term": "Spring 2027",
+  "org": "CSI-4321-Data-Communications",
+  "secret": "prl8obh8",
+  "team": {
+    "id": 21366998,
+    "slug": "classroom50-csi-4321-s27"
+  },
+  "teams": {
+    "teacher": {
+      "id": 21366999,
+      "slug": "classroom50-csi-4321-s27-teacher"
+    },
+    "hta": {
+      "id": 21367001,
+      "slug": "classroom50-csi-4321-s27-hta"
+    },
+    "ta": {
+      "id": 21367002,
+      "slug": "classroom50-csi-4321-s27-ta"
+    }
+  }
+}
