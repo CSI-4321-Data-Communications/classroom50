@@ -9,18 +9,18 @@
         "repo": "Project0",
         "branch": "main"
       },
-      "due": "2026-08-29T04:59:00Z",
+      "due": "2027-01-23T05:59:00Z",
       "due_meta": {
-        "input": "2026-08-28T23:59:00",
+        "input": "2027-01-22T23:59:00",
         "zone": "America/Chicago",
-        "offset": "-05:00",
+        "offset": "-06:00",
         "source": "auto-detected"
       },
-      "available_from": "2026-08-05T15:29:00Z",
+      "available_from": "2027-01-19T06:00:00Z",
       "available_from_meta": {
-        "input": "2026-08-05T10:29:00",
+        "input": "2027-01-19T00:00:00",
         "zone": "America/Chicago",
-        "offset": "-05:00",
+        "offset": "-06:00",
         "source": "auto-detected"
       },
       "mode": "individual",
@@ -35,6 +35,20 @@
         "repo": "Project1",
         "branch": "main"
       },
+      "due": "2027-01-29T05:59:00Z",
+      "due_meta": {
+        "input": "2027-01-28T23:59:00",
+        "zone": "America/Chicago",
+        "offset": "-06:00",
+        "source": "auto-detected"
+      },
+      "available_from": "2027-01-22T06:00:00Z",
+      "available_from_meta": {
+        "input": "2027-01-22T00:00:00",
+        "zone": "America/Chicago",
+        "offset": "-06:00",
+        "source": "auto-detected"
+      },
       "mode": "individual",
       "autograder": "default"
     },
@@ -46,6 +60,13 @@
         "owner": "CSI-4321-Data-Communications",
         "repo": "UDP-demo",
         "branch": "main"
+      },
+      "available_from": "2027-01-26T06:00:00Z",
+      "available_from_meta": {
+        "input": "2027-01-26T00:00:00",
+        "zone": "America/Chicago",
+        "offset": "-06:00",
+        "source": "auto-detected"
       },
       "mode": "individual",
       "autograder": "default",
@@ -64,6 +85,20 @@
         "repo": "Project2",
         "branch": "main"
       },
+      "due": "2027-02-03T05:59:00Z",
+      "due_meta": {
+        "input": "2027-02-02T23:59:00",
+        "zone": "America/Chicago",
+        "offset": "-06:00",
+        "source": "auto-detected"
+      },
+      "available_from": "2027-01-28T06:00:00Z",
+      "available_from_meta": {
+        "input": "2027-01-28T00:00:00",
+        "zone": "America/Chicago",
+        "offset": "-06:00",
+        "source": "auto-detected"
+      },
       "mode": "individual",
       "autograder": "default"
     },
@@ -74,6 +109,20 @@
         "owner": "CSI-4321-Data-Communications",
         "repo": "Project3",
         "branch": "main"
+      },
+      "due": "2027-02-26T05:59:00Z",
+      "due_meta": {
+        "input": "2027-02-25T23:59:00",
+        "zone": "America/Chicago",
+        "offset": "-06:00",
+        "source": "auto-detected"
+      },
+      "available_from": "2027-02-02T06:00:00Z",
+      "available_from_meta": {
+        "input": "2027-02-02T00:00:00",
+        "zone": "America/Chicago",
+        "offset": "-06:00",
+        "source": "auto-detected"
       },
       "mode": "team",
       "autograder": "default",
@@ -95,6 +144,20 @@
         "repo": "Project4",
         "branch": "main"
       },
+      "due": "2027-04-09T04:59:00Z",
+      "due_meta": {
+        "input": "2027-04-08T23:59:00",
+        "zone": "America/Chicago",
+        "offset": "-05:00",
+        "source": "auto-detected"
+      },
+      "available_from": "2027-02-25T06:00:00Z",
+      "available_from_meta": {
+        "input": "2027-02-25T00:00:00",
+        "zone": "America/Chicago",
+        "offset": "-06:00",
+        "source": "auto-detected"
+      },
       "mode": "team",
       "autograder": "default",
       "max_group_size": 4,
@@ -114,6 +177,20 @@
         "owner": "CSI-4321-Data-Communications",
         "repo": "FinalProject",
         "branch": "main"
+      },
+      "due": "2027-05-11T04:59:00Z",
+      "due_meta": {
+        "input": "2027-05-10T23:59:00",
+        "zone": "America/Chicago",
+        "offset": "-05:00",
+        "source": "auto-detected"
+      },
+      "available_from": "2027-03-30T05:00:00Z",
+      "available_from_meta": {
+        "input": "2027-03-30T00:00:00",
+        "zone": "America/Chicago",
+        "offset": "-05:00",
+        "source": "auto-detected"
       },
       "mode": "team",
       "autograder": "default",
