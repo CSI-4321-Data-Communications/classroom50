@@ -106,6 +106,26 @@
       },
       "copy_about": true,
       "copy_topics": true
+    },
+    {
+      "slug": "final-project",
+      "name": "Final Project",
+      "template": {
+        "owner": "CSI-4321-Data-Communications",
+        "repo": "FinalProject",
+        "branch": "main"
+      },
+      "mode": "team",
+      "autograder": "default",
+      "max_group_size": 4,
+      "team_formation": "teacher",
+      "feedback_pr": true,
+      "no_autograder": true,
+      "grading": {
+        "mode": "off"
+      },
+      "copy_about": true,
+      "copy_topics": true
     }
   ]
 }
